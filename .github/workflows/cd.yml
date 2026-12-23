@@ -12,11 +12,11 @@ jobs:
         with:
           node-version: '20'
       - name: Install packages
-        run: yarn install
+        run: npm install
       - name: Run tests
-        run: yarn test
+        run: npm test
       - name: Build for GitHub pages
-        run: yarn build
+        run: npm run build
       - name: Deploy to gh-pages branch
         uses: JamesIves/github-pages-deploy-action@4.1.4
         with:
